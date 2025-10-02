@@ -1,116 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>Logos — Team Frameset</title>
-</head>
-<frameset cols="220,*">
-  <frame src="left.html" name="left">
-  <frame src="testimonials.html" name="right">
-  <noframes>
-    <p>Your browser does not support frames. Open <a href="testimonials.html">Testimonials</a>.</p>
-  </noframes>
-</frameset>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>Logos — Nav</title>
-</head>
-<body style="font-family: Arial, Helvetica, sans-serif; line-height:1.4; margin:10px;">
-  <h3 style="margin:0 0 8px 0;">Logos</h3>
-  <a href="testimonials.html" target="right">Customer Testimonials</a><br>
-  <a href="products.html" target="right">Products</a><br>
-  <a href="about.html" target="right">About</a>
-  <p style="color:#666; font-size: 14px; margin-top:10px;">(Links open on the right; the left stays visible.)</p>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
   <meta charset="utf-8" />
-  <title>Logos — Customer Testimonials</title>
-  <base target="right">
+  <title>Logos — Customer Testimonials (Single File)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <style>
-    /* Very basic styles — no frameworks, minimal CSS */
-    body{font-family: Arial, Helvetica, sans-serif; margin:14px; line-height:1.5; color:#111;}
-    h1{margin-top:0; font-size:22px;}
-    .box{border:1px solid #e0e6f2; padding:12px; border-radius:8px; background:#fafcff;}
-    .quote{border:1px solid #e8edf5; padding:8px; border-radius:6px; margin:8px 0; background:#fff;}
-    .muted{color:#666;}
-    .btn{display:inline-block; border:1px solid #3a6ea5; padding:6px 10px; border-radius:6px; text-decoration:none; color:#3a6ea5; margin-right:6px;}
+    /* Simple, beginner-level styling — no frameworks, minimal CSS */
+    html,body{margin:0;padding:0}
+    body{font-family:Arial,Helvetica,sans-serif;line-height:1.5;color:#111}
+    .layout{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+    nav{background:#f3f6fb;border-right:1px solid #dde7f6;padding:16px}
+    nav h2{margin:0 0 10px;font-size:18px}
+    nav a{display:block;padding:6px 8px;margin:2px 0;text-decoration:none;color:#0b57d0;border-radius:6px}
+    nav a:hover{background:#e7f0ff}
+    main{padding:18px}
+    .card{background:#fff;border:1px solid #e6eef9;border-radius:8px;padding:14px}
+    h1,h2{margin-top:0}
+    h1{font-size:22px}
+    .quote{border:1px solid #e9eef5;border-radius:6px;padding:8px;margin:8px 0;background:#fff}
+    .muted{color:#666}
+    .btn{display:inline-block;border:1px solid #3a6ea5;padding:6px 10px;border-radius:6px;text-decoration:none;color:#3a6ea5;margin-right:6px}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    footer{margin-top:10px;padding-top:8px;border-top:1px dashed #dde7f6;color:#666;font-size:14px}
+    .spacer{height:12px}
   </style>
 </head>
 <body>
-  <h1>Customer <span style="color:#3a6ea5">Testimonials</span></h1>
+  <div class="layout">
+    <!-- Left navigation (stays visible) -->
+    <nav>
+      <h2>Logos</h2>
+      <a href="#testimonials">Customer Testimonials</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <div class="spacer"></div>
+      <p class="muted" style="font-size:14px">Links load on the right; the left stays visible.</p>
+    </nav>
 
-  <div class="box">
-    <p>
-      <b>Why people choose Logos:</b>
-      We pair <i>editorial craftsmanship</i> with <u>reliable distribution</u> so your stories reach the right readers.
-      We blend <span style="color:#2aa198">classic publishing</span> with simple tools.
-    </p>
+    <!-- Right content -->
+    <main>
+      <!-- Page #5: Customer Testimonials -->
+      <section id="testimonials" class="card">
+        <h1>Customer <span style="color:#3a6ea5">Testimonials</span></h1>
+        <p>
+          <b>Why people choose Logos:</b>
+          We pair <i>editorial craftsmanship</i> with <u>reliable distribution</u>
+          so your stories reach the right readers. We blend
+          <span style="color:#2aa198">classic publishing</span> with simple tools.
+        </p>
 
-    <!-- One small picture (inline SVG so no file needed) -->
-    <p class="muted" style="display:flex; align-items:center; gap:8px;">
-      <svg viewBox="0 0 64 64" width="36" height="36" aria-label="Logo mark">
-        <rect x="6" y="10" width="24" height="44" rx="6" fill="#3a6ea5"></rect>
-        <rect x="34" y="10" width="24" height="44" rx="6" fill="#2aa198"></rect>
-      </svg>
-      Trusted by indie shops and university presses.
-    </p>
+        <!-- One small picture (inline SVG so no external file needed) -->
+        <p class="muted" style="display:flex;align-items:center;gap:8px;margin:8px 0 6px">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-label="Logo mark">
+            <rect x="6" y="10" width="24" height="44" rx="6" fill="#3a6ea5"></rect>
+            <rect x="34" y="10" width="24" height="44" rx="6" fill="#2aa198"></rect>
+          </svg>
+          Trusted by indie shops and university presses.
+        </p>
 
-    <div class="quote">
-      “Our launch was smooth—week-one sell-through beat plan by <b style="color:#3a6ea5">32%</b>.”<br>
-      <span class="muted">— Athena Books, Retail Partner</span>
-    </div>
-    <div class="quote">
-      “They caught metadata issues I would have missed. Clear edits and quick proofing.”<br>
-      <span class="muted">— Mira Chen, Debut Author</span>
-    </div>
-    <div class="quote">
-      “Fast turnaround and consistent quality. We’ll be back next season.”<br>
-      <span class="muted">— Helios University Press</span>
-    </div>
+        <div class="quote">
+          “Our launch was smooth—week-one sell-through beat plan by
+          <b style="color:#3a6ea5">32%</b>.”<br>
+          <span class="muted">— Athena Books, Retail Partner</span>
+        </div>
+        <div class="quote">
+          “They caught metadata issues I would have missed. Clear edits and quick proofing.”<br>
+          <span class="muted">— Mira Chen, Debut Author</span>
+        </div>
+        <div class="quote">
+          “Fast turnaround and consistent quality. We’ll be back next season.”<br>
+          <span class="muted">— Helios University Press</span>
+        </div>
 
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:6px;">
-      <ul>
-        <li>Editorial + cover support</li>
-        <li>Distribution setup</li>
-        <li>Retail &amp; library channels</li>
-      </ul>
-      <ol>
-        <li>Submit manuscript</li>
-        <li>Review edits &amp; proof</li>
-        <li>Approve and launch</li>
-      </ol>
-    </div>
+        <div class="grid2" style="margin-top:6px">
+          <ul>
+            <li>Editorial + cover support</li>
+            <li>Distribution setup</li>
+            <li>Retail &amp; library channels</li>
+          </ul>
+          <ol>
+            <li>Submit manuscript</li>
+            <li>Review edits &amp; proof</li>
+            <li>Approve and launch</li>
+          </ol>
+        </div>
 
-    <!-- Keep total hyperlinks ≤ 3 (one internal, one external, one email) -->
-    <p style="margin-top:8px;">
-      <a class="btn" href="products.html">View Products</a>
-      <a class="btn" href="https://www.publishers.org/" target="_blank" rel="noopener">Publishing Industry (AAP)</a>
-      <a class="btn" href="mailto:testimonials@logos-books.example?subject=Testimonial%20Inquiry">Email Page Creator</a>
-    </p>
+        <!-- Keep total hyperlinks small (one internal, one external, one email) -->
+        <p style="margin-top:8px">
+          <a class="btn" href="#products">View Products</a>
+          <a class="btn" href="https://www.publishers.org/" target="_blank" rel="noopener">Publishing Industry (AAP)</a>
+          <a class="btn" href="mailto:testimonials@logos-books.example?subject=Testimonial%20Inquiry">Email Page Creator</a>
+        </p>
 
-    <!-- Downloadable file (tiny data URL so it works immediately) -->
-    <p>
-      <a
-        href='data:text/plain;charset=utf-8,Logos%20Customer%20Story%20Summary%0A-%20Athena%20Books%3A%2032%%20above%20plan%0A-%20Mira%20Chen%3A%20Editorial%20%2B%20metadata%0A-%20Helios%20UP%3A%20Fast%20proof%20%26%20quality%0A'
-        download="Logos_Customer_Story_Summary.txt"
-      >Download: Customer Story Summary</a>
-    </p>
+        <!-- Downloadable file (tiny data URL so it works immediately) -->
+        <p>
+          <a
+            href='data:text/plain;charset=utf-8,Logos%20Customer%20Story%20Summary%0A-%20Athena%20Books%3A%2032%%20above%20plan%0A-%20Mira%20Chen%3A%20Editorial%20%2B%20metadata%0A-%20Helios%20UP%3A%20Fast%20proof%20%26%20quality%0A'
+            download="Logos_Customer_Story_Summary.txt"
+          >Download: Customer Story Summary</a>
+        </p>
 
-    <p class="muted">Font styles used: default sans-serif (Arial) and basic inline styles; colors appear in the header and text above.</p>
+        <footer>
+          Date last modified: <span id="lastMod">—</span>
+        </footer>
+      </section>
+
+      <!-- Simple placeholders so your nav doesn’t “404” -->
+      <section id="products" class="card" style="margin-top:14px">
+        <h2>Products</h2>
+        <p><b>Coming soon:</b> simple descriptions of services and packages.</p>
+        <ul>
+          <li>Editing &amp; Proof</li>
+          <li>Cover &amp; Layout</li>
+          <li>Distribution Setup</li>
+        </ul>
+      </section>
+
+      <section id="about" class="card" style="margin-top:14px">
+        <h2>About Logos</h2>
+        <p>We help authors and presses get from manuscript to market—simply.</p>
+      </section>
+    </main>
   </div>
 
-  <p style="margin-top:12px; color:#666;">
-    Date last modified: <span id="lastMod">—</span>
-  </p>
-
   <script>
-    // Simple, beginner-level: use browser-provided value
+    // Beginner-level: show browser-provided last modified value
     (function(){
       var mod = document.lastModified;
       document.getElementById('lastMod').textContent = mod || new Date().toLocaleString();
