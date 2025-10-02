@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Logos — Customer Testimonials</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- If your team frameset names the right frame "right", internal links
+       will keep the left nav visible. External links explicitly open _blank. -->
+  <base target="right">
+
+  <style>
+    :root{
+      --ink:#111;
+      --accent:#3a6ea5;      /* 1st font color */
+      --accent-2:#2aa198;    /* 2nd font color */
+      --paper:#fff;
+      --muted:#666;
+      --card:#f7f9fc;
+      --ring:#e5eef9;
+    }
+    html,body{margin:0; padding:0; background:var(--paper); color:var(--ink); font-family: Arial, Helvetica, sans-serif; line-height:1.6;}
+    .wrap{max-width:960px; margin:0 auto; padding:24px;}
+    header{
+      display:flex; align-items:center; gap:16px; padding:20px; background:linear-gradient(180deg, var(--card), #fff);
+      border-bottom:1px solid var(--ring);
+    }
+    .mark{
+      width:64px; height:64px; flex:0 0 auto; display:grid; place-items:center; border-radius:12px; background:var(--ring);
+      box-shadow: 0 1px 0 rgba(0,0,0,.05) inset;
+    }
+    .brand{font-family: Georgia, "Times New Roman", serif; /* 2nd font style (family) */ }
+    h1{margin:0; font-size:1.8rem; letter-spacing:.2px;}
+    .tagline{margin:.25rem 0 0; color:var(--muted); font-size:.95rem;}
+    .section{background:var(--card); border:1px solid var(--ring); border-radius:14px; padding:20px; margin:24px 0;}
+    .accent{color:var(--accent);}               /* colored text #1 */
+    .accent-2{color:var(--accent-2);}          /* colored text #2 */
+    .large-text{font-size:1.15rem;}            /* extra font size (non-header) */
+    .small-text{font-size:.9rem;}              /* another font size (non-header) */
+    .quote{
+      display:grid; grid-template-columns:auto 1fr; gap:12px; padding:14px; background:#fff; border:1px solid var(--ring);
+      border-radius:12px; margin:12px 0;
+    }
+    .quote svg{width:28px; height:28px; opacity:.8;}
+    .cite{color:var(--muted); font-style:italic;}
+    .lists{display:grid; gap:14px; grid-template-columns:1fr 1fr;}
+    .lists ul, .lists ol{margin:0; padding-left:18px;}
+    .links{display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:10px;}
+    a.btn{
+      display:inline-block; text-decoration:none; border:1px solid var(--accent); padding:8px 12px; border-radius:10px;
+      transition:transform .06s ease; font-weight:600; color:var(--accent);
+    }
+    a.btn:hover{transform:translateY(-1px);}
+    footer{margin:32px 0 8px; padding-top:12px; border-top:1px dashed var(--ring); color:var(--muted); font-size:.92rem;}
+    .u{ text-decoration: underline; }          /* explicit underline usage */
+    .b{ font-weight: bold; }                   /* explicit bold usage */
+    .i{ font-style: italic; }                  /* explicit italics usage */
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <!-- Inline SVG counts as a picture -->
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" role="img" aria-label="Open book logo">
+        <path d="M8 16c8-6 20-6 28 0v32c-8-6-20-6-28 0V16z" fill="#3a6ea5"/>
+        <path d="M28 16c8-6 20-6 28 0v32c-8-6-20-6-28 0V16z" fill="#2aa198"/>
+        <line x1="8" y1="16" x2="36" y2="16" stroke="#fff" stroke-width="2"/>
+        <line x1="28" y1="16" x2="56" y2="16" stroke="#fff" stroke-width="2"/>
+      </svg>
+    </div>
+    <div>
+      <h1 class="brand">Logos <span class="accent">Customer Testimonials</span></h1>
+      <p class="tagline">Real stories from authors, bookstores, and readers who trust <span class="i">Logos</span> to bring books to life.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="section">
+      <p class="large-text">
+        <span class="b">Why people love Logos:</span>
+        We pair <span class="i">editorial craftsmanship</span> with <span class="u">reliable distribution</span> so your stories reach the right readers.
+        Our team blends <span class="accent-2">classic publishing know-how</span> with modern analytics.
+      </p>
+
+      <!-- Quotes (each uses an inline SVG "picture") -->
+      <article class="quote">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h5v8H6v8H2V8a4 4 0 0 1 5-4zm10 0h5v8h-6v8h-4V8a4 4 0 0 1 5-4z"/></svg>
+        <div>
+          <p class="large-text">“Our launch was seamless—first-week sell-through beat projections by <span class="b accent">32%</span>.”</p>
+          <p class="cite">— Athena Books, Indie Retail Partner</p>
+        </div>
+      </article>
+
+      <article class="quote">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h5v8H6v8H2V8a4 4 0 0 1 5-4zm10 0h5v8h-6v8h-4V8a4 4 0 0 1 5-4z"/></svg>
+        <div>
+          <p>“From editorial feedback to metadata cleanup, Logos handled details I didn’t even know mattered.”</p>
+          <p class="cite">— Mira Chen, Debut Author</p>
+        </div>
+      </article>
+
+      <article class="quote">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h5v8H6v8H2V8a4 4 0 0 1 5-4zm10 0h5v8h-6v8h-4V8a4 4 0 0 1 5-4z"/></svg>
+        <div>
+          <p>“The <span class="u">turnaround time</span> and <span class="i">proofing quality</span> were outstanding. We’ll be back next season.”</p>
+          <p class="cite">— Helios University Press</p>
+        </div>
+      </article>
+
+      <div class="lists">
+        <ul>
+          <li>Trusted by <span class="b">indie</span> and <span class="i">academic</span> publishers</li>
+          <li>Transparent schedules and milestone tracking</li>
+          <li>Retail &amp; library channel optimization</li>
+        </ul>
+        <ol>
+          <li>Submit manuscript &amp; specs</li>
+          <li>Collaborate on edits &amp; cover</li>
+          <li>Approve proofs and launch</li>
+        </ol>
+      </div>
+
+      <!-- Links block: keep total hyperlinks ≤ 3 -->
+      <div class="links">
+        <!-- Internal link example (stays in right frame) -->
+        <a class="btn" href="products.html">View Products</a>
+
+        <!-- External link: must open in a new window -->
+        <a class="btn" href="https://www.publishers.org/" target="_blank" rel="noopener">Publishing Industry (AAP)</a>
+
+        <!-- Email link to page creator (fake allowed) -->
+        <a class="btn" href="mailto:testimonials@logos-books.example?subject=Testimonial%20Inquiry">Email Page Creator</a>
+      </div>
+
+      <!-- “Downloadable file relevant to the company” (data URL).
+           You may replace this with a real PDF in your repo later. -->
+      <p class="small-text" style="margin-top:14px;">
+        <a
+          href='data:text/plain;charset=utf-8,Logos%20Customer%20Story%20Summary%0A%0A-%20Athena%20Books%3A%2032%%20above%20projection%0A-%20Mira%20Chen%3A%20Editorial%20%2B%20metadata%20support%0A-%20Helios%20University%20Press%3A%20Quality%20proofing%20%26%20fast%20turnarounds%0A'
+          download="Logos_Customer_Story_Summary.txt"
+        >Download: Customer Story Summary</a>
+      </p>
+    </section>
+
+    <footer>
+      <div id="modified">Date last modified: <span id="lastMod">—</span></div>
+    </footer>
+  </main>
+
+  <script>
+    // Auto-update "Date last modified" using code (not manual text)
+    (function(){
+      var mod = document.lastModified; // browser-provided string
+      document.getElementById('lastMod').textContent = mod || new Date().toLocaleString();
+    })();
+  </script>
+</body>
+</html>
